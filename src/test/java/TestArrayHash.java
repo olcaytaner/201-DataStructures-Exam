@@ -33,7 +33,7 @@ public class TestArrayHash {
 
     @Test
     public void testEqualPairSums() {
-        assertTrue(Hash.equalPairSums(new int[]{1, 5, 11, 8, 13}));
+        assertTrue(Hash.equalPairSums(new int[]{1, 6, 11, 8, 13}));
         assertFalse(Hash.equalPairSums(new int[]{1, 2, 4, 8, 16, 32, 64, 128}));
         assertTrue(Hash.equalPairSums(new int[]{1, 2, 4, 8, 16, 32, 64, 128, 16}));
         assertFalse(Hash.equalPairSums(new int[]{1, 3, 9, 27, 81, 243, 729}));
